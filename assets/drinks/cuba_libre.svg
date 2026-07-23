@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 140" width="128" height="128">
+<defs></defs>
+
+    <clipPath id="clipCL"><path d="M 36 18 L 84 18 L 76 122 Q 76 128 70 128 L 50 128 Q 44 128 44 122 Z"/></clipPath>
+    <g clip-path="url(#clipCL)">
+      <rect x="30" y="46" width="60" height="86" fill="#3b2410"/>
+      <circle cx="52" cy="62" r="2" fill="#ffffff" fill-opacity="0.5"/><circle cx="66" cy="78" r="2" fill="#ffffff" fill-opacity="0.5"/><circle cx="58" cy="98" r="2" fill="#ffffff" fill-opacity="0.5"/>
+    </g>
+    <path d="M 36 18 L 84 18 L 76 122 Q 76 128 70 128 L 50 128 Q 44 128 44 122 Z" fill="none" stroke="#f5f5f7" stroke-opacity="0.85" stroke-width="3"/>
+    
+    <g transform="translate(80 24) rotate(-25)">
+      <path d="M -14 0 A 14 14 0 0 1 14 0 Z" fill="#f2f5e6"/>
+      <path d="M -14 0 A 14 14 0 0 1 14 0 Z" fill="none" stroke="#4c7a1f" stroke-width="2"/>
+      <path d="M -9 0 A 9 9 0 0 1 9 0 Z" fill="#a8d15a"/>
+      <line x1="0" y1="0" x2="0" y2="-8" stroke="#7fae3d" stroke-width="1"/>
+      <line x1="-6" y1="-1" x2="-3" y2="-7" stroke="#7fae3d" stroke-width="1"/>
+      <line x1="6" y1="-1" x2="3" y2="-7" stroke="#7fae3d" stroke-width="1"/>
+    </g>
+    
+</svg>
